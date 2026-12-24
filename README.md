@@ -2,11 +2,13 @@
 
 # Hi, I'm Mason 👋
 
-**AI & Systems Engineer** · Building Hybrid LLM Security Tools, Autonomous Voice Agents & Full-Stack Apps
+**AI & Systems Engineer** · Building Interactive 3D Companions, LLM Security Tools & Full-Stack Apps
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
 
@@ -14,26 +16,42 @@
 
 ---
 
-### What I Build
+### ⭐ Featured: JERRY
 
-I focus on **practical, production-minded AI systems** — combining deterministic engineering (rule engines, typed pipelines, automated testing, CI) with LLM reasoning so AI tools are reliable, auditable, and actually usable.
+**A 3D cat who lives in a penthouse on my desktop and reacts to my real work.**
 
-- 🛡️ **AI + Security Operations:** Hybrid rule-based + LLM log classification and SOC alert triage ([`soc-assistant`](https://github.com/mayson208/soc-assistant), [`soc-log-classifier`](https://github.com/mayson208/soc-log-classifier))
-- 🧠 **Voice & Persistent Memory Agents:** Local-first desktop voice companion and Obsidian-backed second brain ([`JERRYBOT`](https://github.com/mayson208/JERRYBOT), [`jerry-memory`](https://github.com/mayson208/jerry-memory))
-- 📊 **Full-Stack Data Products:** TypeScript/React applications powered by real public and financial datasets ([`property-evaluator`](https://github.com/mayson208/property-evaluator), [`ct-civic-dashboard`](https://github.com/mayson208/ct-civic-dashboard))
+![JERRY works at his desk while Claude Code researches, then celebrates when it is done](assets/jerry.webp)
+
+When Claude Code starts researching, JERRY sits down and works. When it finishes, he celebrates. In between he reads, plays records and curls up in bed.
+
+- **Real events, not a loop:** Claude Code hooks feed a local server, and a state machine decides what he does, even with several sessions open at once.
+- **A rendered look at live speed:** the room is lit in Blender, and JERRY moves through it in live 3D, following the real time of day.
+- **Models built by code:** Python scripts build the cat, his clothes and the room props in Blender.
+- **A small world to look after:** real work earns play money for his shop, and he has a wardrobe and furniture that moves.
+- **Tested:** 449 TypeScript and 220 Python tests run in CI.
+
+`TypeScript` · `React` · `Three.js` · `XState` · `Python` · `Blender`
+
+<details>
+<summary><b>See the room at four times of day</b></summary>
+
+![The room at noon, in the evening, at night and at Christmas](assets/jerry-hours.webp)
+
+</details>
+
+*The code is in a private repo for now.*
 
 ---
 
-### Featured Projects
+### More Projects
 
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
-| **[`soc-assistant`](https://github.com/mayson208/soc-assistant)** | Python · Claude/LLM · `pytest` · CI | AI SOC Analyst Assistant combining deterministic security log detection rules with LLM-generated triage explanations |
-| **[`soc-log-classifier`](https://github.com/mayson208/soc-log-classifier)** | Python · `pyproject.toml` · `pytest` · CI | Structured security log classifier with automated triage scoring, unit tests, and CI |
-| **[`JERRYBOT`](https://github.com/mayson208/JERRYBOT)** | Python · PyQt5 · Whisper · Porcupine · ElevenLabs | Always-on voice-controlled desktop AI HUD with wake-word detection, local STT, Claude reasoning, and PC control |
-| **[`jerry-memory`](https://github.com/mayson208/jerry-memory)** | Obsidian · Python · GitHub | Persistent AI memory vault & second brain with automated session context loading/saving |
-| **[`ct-civic-dashboard`](https://github.com/mayson208/ct-civic-dashboard)** | TypeScript · React · Vite · Socrata API | Live Connecticut civic data dashboard covering labor, budget, education, public safety, and town profiles |
-| **[`property-evaluator`](https://github.com/mayson208/property-evaluator)** | TypeScript · React · Vite · Tailwind | Interactive real estate deal & property evaluation workspace |
+| 🛡️ **[`soc-assistant`](https://github.com/mayson208/soc-assistant)** | Python · Pandas · LLM · `pytest` · CI | Turns raw SSH logs into reviewed security incidents. Rules find the attacks, AI only explains them, and every sentence must cite its log lines. Reduced a public dataset of 655,147 lines to 417 incidents |
+| 📊 **[`soc-log-classifier`](https://github.com/mayson208/soc-log-classifier)** | Python · scikit-learn · `pytest` · CI | A full machine learning lifecycle for SSH security logs: dataset checks, leakage-aware splits, evaluation, error analysis and a model registry |
+| 🧠 **[`jerry-memory`](https://github.com/mayson208/jerry-memory)** | Python · SQLite · Obsidian · MCP | A long-term memory for AI coding sessions, with a local search engine measured on a hand-labelled question set |
+| 🏠 **[`property-evaluator`](https://github.com/mayson208/property-evaluator)** | TypeScript · React · Vite | Property valuation and deal analysis, from comparable sales to mortgage and stress tests |
+| 🎮 **[`Game-Ready-Toolkit`](https://github.com/mayson208/Game-Ready-Toolkit)** | Java | A Windows app that prepares a PC for gaming with per-game profiles, and can undo every change |
 
 ---
 

@@ -16,7 +16,7 @@
 
 ---
 
-### ⭐ Featured: JERRY
+### ⭐ Featured: [JERRY](https://github.com/mayson208/jerry)
 
 **A 3D cat who lives in a penthouse on my desktop and reacts to my real work.**
 
@@ -28,7 +28,7 @@ When Claude Code starts researching, JERRY sits down and works. When it finishes
 - **A rendered look at live speed:** the room is lit in Blender, and JERRY moves through it in live 3D, following the real time of day.
 - **Models built by code:** Python scripts build the cat, his clothes and the room props in Blender.
 - **A small world to look after:** real work earns play money for his shop, and he has a wardrobe and furniture that moves.
-- **Tested:** 449 TypeScript and 220 Python tests run in CI.
+- **Tested:** hundreds of TypeScript and Python tests run on every change.
 
 `TypeScript` · `React` · `Three.js` · `XState` · `Python` · `Blender`
 
@@ -39,7 +39,7 @@ When Claude Code starts researching, JERRY sits down and works. When it finishes
 
 </details>
 
-*The code is in a private repo for now.*
+**[See the code and try him yourself →](https://github.com/mayson208/jerry)** Free to use under the MIT license.
 
 ---
 
